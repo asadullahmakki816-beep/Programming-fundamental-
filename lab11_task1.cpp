@@ -5,8 +5,6 @@
  * QUESTION:
  * Write a program that appends daily temperature readings to a log file with a timestamp.
  *
- * Build: g++ -std=c++20 -Wall -Wextra lab11_task1.cpp -o lab11_task1
- */
 
 #include <ctime>
 #include <fstream>
